@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+.env/
+
+# Database
+*.db
+
+# Exports
+exports/
+
+# IDE
+.idea/

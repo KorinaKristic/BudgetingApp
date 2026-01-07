@@ -679,7 +679,7 @@ class BudgetCLI:
         print(f"  Razlika: {money(diff)} ({pct:.2f}%)")
         print()
 
-        # --- GRAF: potrošnja po kategorijama (bar chart) ---
+        # GRAF: potrošnja po kategorijama
         if spent_by_category:
             cats = list(spent_by_category.keys())
             values = list(spent_by_category.values())
@@ -692,7 +692,7 @@ class BudgetCLI:
             plt.tight_layout()
 
             Path("exports").mkdir(exist_ok=True)
-            # Save as PNG
+            # PNG
             png_fname = f"exports/spending_by_category_{y}_{m:02d}.png"
             plt.savefig(png_fname)
 
@@ -700,7 +700,7 @@ class BudgetCLI:
 
             print(f"\nGraf spremljen u: {png_fname}")
 
-        # --- PIE CHART: udjeli potrošnje po kategorijama ---
+        # PIE CHART
         if spent_by_category:
             plt.figure(figsize=(6, 6))
             plt.pie(
